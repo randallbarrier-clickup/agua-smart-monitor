@@ -1,0 +1,7 @@
+{
+  "US": { "name": "United States", "lead_ppb": 15.0, "source": "EPA Lead and Copper Rule action level" },
+  "MX": { "name": "Mexico", "lead_ppb": 10.0, "source": "NOM-127-SSA1-2021" },
+  "BR": { "name": "Brazil", "lead_ppb": 10.0, "source": "GM/MS Ordinance 888/2021" },
+  "IN": { "name": "India", "lead_ppb": 10.0, "source": "BIS IS 10500:2012" },
+  "AU": { "name": "Australia", "lead_ppb": 10.0, "source": "Australian Drinking Water Guidelines" }
+}
