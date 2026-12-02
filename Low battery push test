@@ -1,0 +1,13 @@
+import pytest
+
+from smart_monitor.notifications import low_battery
+
+
+def test_notifies_at_fifteen_percent():
+    assert low_battery(15) is True
+    assert low_battery(16) is False
+
+
+def test_rejects_impossible_readings():
+    with pytest.raises(ValueError):
+        low_battery(120)
