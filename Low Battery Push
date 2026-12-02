@@ -1,0 +1,10 @@
+"""Device-health notifications for Smart Monitor Home."""
+
+LOW_BATTERY_PCT = 15
+
+
+def low_battery(battery_pct: int) -> bool:
+    """True when the customer should get a low-battery push notification."""
+    if not 0 <= battery_pct <= 100:
+        raise ValueError("battery_pct must be between 0 and 100")
+    return battery_pct <= LOW_BATTERY_PCT
