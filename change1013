@@ -1,0 +1,4 @@
+## [3.4.0] - Unreleased
+### Added
+- Lead (Pb) alerts for Canada, United Kingdom, Germany, France and Spain (AGUA-1004).
+  Canada customers are warned at 4 ppb (80% of the 5 µg/L MAC).
