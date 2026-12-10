@@ -17,7 +17,7 @@ def test_canada_warns_earlier_than_us():
 
 
 def test_eu_markets_warn_at_eight_ppb():
-    for code in ("DE", "FR", "ES"):
+    for code in ("GB", "DE", "FR", "ES"):
         assert should_alert(code, 8.0) is True
         assert should_alert(code, 7.9) is False
 
