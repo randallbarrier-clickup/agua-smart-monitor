@@ -1,5 +1,3 @@
-# agua-smart-monitor
-Regional contaminant limits and alert logic for the Agua Smart Monitor water-quality sensor.
 # Agua Smart Monitor · Alerting Rules
 
 Regional contaminant limits and alert logic for the **Agua Smart Monitor**, the in-home and commercial water-quality sensor sold in 10 countries. Firmware calls `smart_monitor.thresholds` to decide when a reading triggers a customer alert in the Agua Portal and mobile app.
